@@ -1,0 +1,33 @@
+
+---
+
+## 📄 submission.yml
+
+```yaml
+# Token Vault UUPS Upgradeable Assignment Submission
+version: "1.0.0"
+assignment_id: "token-vault-uups-challenge"
+student_id: "basasindhu04"
+
+project_structure:
+  contracts_path: "./contracts"
+  tests_path: "./test"
+  scripts_path: "./scripts"
+
+implementation_details:
+  pattern: "UUPS (Universal Upgradeable Proxy Standard)"
+  solidity_version: "0.8.20"
+  framework: "Hardhat"
+
+test_suite_summary:
+  total_tests: 22
+  passing_tests: 22
+  status: "All Tests Passing"
+
+verification_commands:
+  compile: "npx hardhat compile"
+  test: "npx hardhat test"
+
+notes:
+  - "Storage gaps (uint256[n] __gap) implemented for upgrade safety."
+  - "C3 Linearization warnings acknowledged and verified via exhaustive testing."
